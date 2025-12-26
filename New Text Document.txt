@@ -1,13 +1,82 @@
-let slideIndex = 0;
-showSlides();
-
-function showSlides() {
-    let slides = document.getElementsByClassName("slide");
-    for (let i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";
-    }
-    slideIndex++;
-    if (slideIndex > slides.length) { slideIndex = 1; }
-    slides[slideIndex - 1].style.display = "block";
-    setTimeout(showSlides, 3000);
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
 }
+
+header {
+    background: #1e1e2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    padding: 14px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #555;
+}
+
+section {
+    padding: 20px;
+    background: white;
+    margin: 10px;
+}
+
+ul li {
+    padding: 5px;
+}
+
+form input, form textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    background: #1e1e2f;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: #1e1e2f;
+    color: white;
+    padding: 10px;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        border-bottom: 1px solid #444;
+    }
+
+    section {
+        margin: 5px;
+    }
+
+    video, img {
+        width: 100%;
+        height: auto;
+.slideshow {
+    max-width: 400px;
+    margin: auto;
+}
+
+.slide {
+    width: 100%;
+    display: none;
+    }
